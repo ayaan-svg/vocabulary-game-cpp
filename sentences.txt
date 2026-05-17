@@ -1,0 +1,26 @@
+The quick brown fox jumps over the lazy dog.
+fox
+An apple a day keeps the doctor away.
+apple
+A journey of a thousand miles begins with a single step.
+journey
+To be or not to be, that is the question.
+question
+All that glitters is not gold.
+glitters
+The early bird catches the worm.
+bird
+A picture is worth a thousand words.
+picture
+Better late than never.
+late
+Actions speak louder than words.
+actions
+Don't count your chickens before they hatch.
+count
+You can't judge a book by its cover.
+judge
+Every cloud has a silver lining.
+cloud
+
+

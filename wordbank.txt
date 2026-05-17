@@ -1,0 +1,10 @@
+apple A fruit that grows on trees.
+banana A long yellow fruit that monkeys love.
+chair A piece of furniture for sitting.
+computer An electronic device used for processing data.
+elephant A large mammal with a trunk.
+flower A plant known for its colorful blossoms.
+guitar A musical instrument with strings.
+house A building where people live.
+island A piece of land surrounded by water.
+jacket A garment worn on the upper body for warmth.
